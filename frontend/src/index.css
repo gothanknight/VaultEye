@@ -1,0 +1,31 @@
+/* Tailwind v4 — must be first */
+@import "tailwindcss";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #E6EDF3;
+  /* Deep charcoal — Vercel/GitHub dark aesthetic */
+  background-color: #0F1117;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+input, select, button, textarea {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+}
