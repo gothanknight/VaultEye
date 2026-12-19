@@ -1,4 +1,4 @@
-# VaultEye — Transaction Behavior Analysis System
+# VaultEye: Transaction Behavior Analysis System
 ## 🎥 Demo Video
 [Watch Demo](https://drive.google.com/file/d/1qsoU0_g0F_RWmCaGQvrhCkEhwFKbsS1i/preview)
 
