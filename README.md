@@ -2,6 +2,9 @@
 ## 🎥 Demo Video
 [Watch Demo](https://drive.google.com/file/d/1qsoU0_g0F_RWmCaGQvrhCkEhwFKbsS1i/preview)
 
+## Read complete breakdown
+Notion: (https://cherry-dosa-8ac.notion.site/35581b39edfa8040bd3ef418694b919a?v=35581b39edfa80ca96d5000c4a4a88cb&source=copy_link)
+
 **Built by Nisarg Trivedi | B.Tech CSE**
 
 VaultEye is an end-to-end financial fraud detection system for internal bank and fintech operations teams. It scores every transaction using a trained machine learning model, assigns a risk level, and presents results on a live dashboard so analysts can act fast — without manually reviewing millions of rows.
@@ -448,7 +451,7 @@ For production, only `DATABASE_URL` in `.env` needs to change — the codebase i
 
 ```env
 # Local development
-DATABASE_URL=postgresql://postgres:password@localhost:5432/vaulteye_logs
+DATABASE_URL=postgresql://postgres:password@localhost:5432/lineage
 
 # Railway (production example)
 DATABASE_URL=postgresql://user:pass@host.railway.app:5432/railway
@@ -777,7 +780,7 @@ CREATE TABLE
 Create `.env` in the project root:
 
 ```env
-DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5432/vaulteye_logs
+DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5432/lineage
 JWT_SECRET=your-long-random-secret
 ADMIN_SECRET=your-admin-secret
 ```
@@ -1037,7 +1040,7 @@ venv\Scripts\pip install "bcrypt==4.0.1"
 ### `FATAL: password authentication failed for user "postgres"`
 Your `DATABASE_URL` password is wrong. Update `.env`:
 ```env
-DATABASE_URL=postgresql://postgres:YOUR_ACTUAL_PASSWORD@localhost:5432/vaulteye_logs
+DATABASE_URL=postgresql://postgres:YOUR_ACTUAL_PASSWORD@localhost:5432/lineage
 ```
 
 ### `connection refused` on port 5432
